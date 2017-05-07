@@ -1,0 +1,39 @@
+# NPLTools
+
+### What is NPLTools 
+NPLTools is a Visual Studio extention for Lua/NPL. It provides basic Lua/NPL project system and language service.
+
+### Why a NPLTools
+NPLTools refer to Python Tools and Node.js Tools extensions in Visual Studio,  and try to bring the same things to Lua/NPL.
+
+### What is NPL
+[NPL](https://github.com/LiXizhi/NPLRuntime/wiki) stands for Nerual Programming Language. It is an open source, fast, general purpose scripting language. Its syntax is 100% compatible with Lua.
+
+### Main Features
+* Project System
+* Syntax Check
+* Auto Completion
+* Tooltip
+* Navigation to
+* Outlining
+* Brace Matching
+
+### How to install
+NPLProject.vsix is the only thing we need to install NPLTools
+
+### How to use
+1. Create Project
+File->New->Project, select a project type under NPL.
+
+2. Setup Project Properties
+Project->Properties
+
+
+### Changes Note:
+2017.5.2 - 2017.5.7
+* works for .npl and .lua files in all kinds of project types
+* autoload and analyze .xml files in the project
+* support SetNPLBreakPoint command
+* auto download packages according to Package.json
+* navigation analysis support require("*.lua") function 
+* navigation analysis support take account of assigning effect
