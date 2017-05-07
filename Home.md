@@ -12,6 +12,7 @@ NPLTools refer to Python Tools and Node.js Tools extensions in Visual Studio,  a
 ### Main Features
 * Project System
 * Syntax Check
+* Format
 * Auto Completion
 * Tooltip
 * Navigation to
