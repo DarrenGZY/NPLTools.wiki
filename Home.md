@@ -38,3 +38,7 @@ Project->Properties
 * auto download packages according to Package.json
 * navigation analysis support require("*.lua") function 
 * navigation analysis support take account of assigning effect
+
+2017.5.8 - 2017.5.14
+* add debugger prototype to NPLTools, refer to AD7Engine, IPCDebugger, remdebug
+* improve auto completion user experience
