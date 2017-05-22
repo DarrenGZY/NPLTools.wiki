@@ -48,3 +48,4 @@ Project->Properties
 * fix parsing synchronization problem, which solves vs crash issue
 * navigation support function parameter
 * change default syntax color
+* add auto completion icon
