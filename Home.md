@@ -42,3 +42,9 @@ Project->Properties
 2017.5.8 - 2017.5.14
 * add debugger prototype to NPLTools, refer to AD7Engine, IPCDebugger, remdebug
 * improve auto completion user experience
+
+2017.5.15 - 2017.5.21
+* breakpoint could be hit and provide some simple stack frame info in debugger
+* fix parsing synchronization problem, which solves vs crash issue
+* navigation support function parameter
+* change default syntax color
