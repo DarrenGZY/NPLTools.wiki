@@ -49,3 +49,8 @@ Project->Properties
 * navigation support function parameter
 * change default syntax color
 * add auto completion icon
+
+2017.5.22 - 2017.5.27
+* braces auto completion
+* support nested stack frame info
+* support step into and step over operation
